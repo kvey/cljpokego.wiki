@@ -1,9 +1,6 @@
 Comparsion of cell traversal algorithms
 ----
 
-
-
-
 ### Next Neighbor Traversal
 Used by:
 *  https://github.com/AHAAAAAAA/PokemonGo-Map
