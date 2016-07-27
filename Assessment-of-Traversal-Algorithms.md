@@ -30,7 +30,7 @@ def getNeighbors():
 ```
 
 Visualization:
-![next neighbor traversal](http://imgur.com/a/KPhzT)
+![next neighbor traversal](images/cellfwdback2ex.png)
 
 
 ### Cell Lookup
@@ -122,7 +122,7 @@ namespace POGOLib.Util
 ```
 
 Visualization: 
-![Edge Traversal](http://imgur.com/ifOx9yh)
+![Edge Traversal](images/celledges.png)
 
 ### FaceIJ Expansion
 Used by: 
@@ -154,7 +154,7 @@ Used by:
 ```
 
 Visualization:
-![FaceIJ Expansion Using Width 4](http://imgur.com/8Dc4tnD)
+![FaceIJ Expansion Using Width 4](images/cellwidth.png)
 
 
 ### Neighbors
@@ -178,8 +178,8 @@ Used by:
 ```
 
 Visualizations:
-![Neighbors Lookup size 15](http://imgur.com/yS4NcZ4)
-![Neighbors Lookup size 18](http://imgur.com/ma8Jkgj)
+![Neighbors Lookup size 15](images/cellsrect15.png)
+![Neighbors Lookup size 18](images/cellsrect18.png)
 
 
 
@@ -199,6 +199,12 @@ Used by:
 Not really a used by. This just doesn't do traversal for you, byo cell_ids
 
 
-*  [image gallery](http://imgur.com/a/KPhzT)
-*  [cell level query comparsion](http://imgur.com/a/A0BLK)
 
+
+## Cell Level Comparsion
+![Test](images/Selection_060.png)
+![Test](images/Selection_061.png)
+![Test](images/Selection_062.png)
+![Test](images/Selection_063.png)
+![Test](images/Selection_064.png)
+![Test](images/Selection_065.png)
