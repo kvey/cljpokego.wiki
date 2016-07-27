@@ -80,7 +80,7 @@ def getNeighbors():
     return walk
 ```
 
-No Visualization - I know this one can't really be optimal... 
+No Visualization 
 
 
 ### Edge Traversal
