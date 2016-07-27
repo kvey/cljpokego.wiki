@@ -207,15 +207,21 @@ Not really a used by. This just doesn't do traversal for you, byo cell_ids
 
 
 ## Cell Level Comparsion
+### Cell Size 15
 ![Test](images/Selection_060.png)
 
+### Cell Size 16
 ![Test](images/Selection_061.png)
 
+### Cell Size 17
 ![Test](images/Selection_062.png)
 
+### Cell Size 18
 ![Test](images/Selection_063.png)
 
+### Cell Size 15 For Reference
 ![Test](images/Selection_064.png)
 
+### Cell Size 18 When Tiled to The Same Area
 ![Test](images/Selection_065.png)
 
