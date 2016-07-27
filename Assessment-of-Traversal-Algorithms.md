@@ -225,3 +225,7 @@ Not really a used by. This just doesn't do traversal for you, byo cell_ids
 ### Cell Size 18 When Tiled to The Same Area
 ![Test](images/Selection_065.png)
 
+### Cell Size 17 When Tiled to The Same Area
+![Test](images/Selection_066.png)
+
+Cell Size 18 returns more results over the same area
