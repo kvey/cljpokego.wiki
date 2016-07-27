@@ -1,6 +1,9 @@
 Comparsion of cell traversal algorithms
 ----
 
+
+
+
 ### Next Neighbor Traversal
 Used by:
 *  https://github.com/AHAAAAAAA/PokemonGo-Map
@@ -196,5 +199,6 @@ Used by:
 Not really a used by. This just doesn't do traversal for you, byo cell_ids
 
 
-[image gallery](http://imgur.com/a/KPhzT)
-[cell level query comparsion](http://imgur.com/a/A0BLK)
+*  [image gallery](http://imgur.com/a/KPhzT)
+*  [cell level query comparsion](http://imgur.com/a/A0BLK)
+
