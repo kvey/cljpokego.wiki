@@ -228,6 +228,3 @@ Not really a used by. This just doesn't do traversal for you, byo cell_ids
 ### Cell Size 17 When Tiled to The Same Area
 ![Test](images/Selection_066.png)
 
-Cell Size 18 returns more results over the same area
-
-I believe this actually has to do with Cell Size 18 getting around truncation of the responses. 
